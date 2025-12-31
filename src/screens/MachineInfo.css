@@ -1,0 +1,65 @@
+/* src/MachineInfo.css */
+* {
+  box-sizing: border-box;
+}
+
+.machine-info {
+  width: 100%;
+  height: 100%;
+  display: flex !important;
+  align-items: center;
+  flex-direction: column;
+}
+
+.machine-card{
+  width: 90% !important;
+  padding: 12px;
+}
+
+.active {
+  background-color: #eaffea; /* Green background for Active */
+}
+
+.inactive {
+  background-color: #ffeaea; /* Red background for Inactive */
+}
+
+.machine-title {
+  font-weight: bold;
+  margin-bottom: 8px;
+  margin-top: 8px;
+  color: #333; /* Dark text color */
+}
+
+.machine-shift,
+.machine-zone {
+  font-size: 1.2rem;
+  margin-top: 8px;
+}
+
+.report-button {
+  margin-top: 2rem;
+  font-size: 1.2rem;
+  padding: 0.5rem 2rem;
+  width: 100% !important;
+  border-radius: 30px;
+  background-color: #007bff; /* Blue button */
+  border: none;
+  color: #fff; /* White text color */
+  text-decoration: none;
+  transition: background-color 0.3s ease;
+}
+
+.report-button:hover {
+  background-color: #0056b3; /* Darker blue on hover */
+}
+
+.loading-message {
+  font-size: 1.2rem;
+  margin-top: 2rem;
+  color: #555; /* Gray text color */
+}
+
+.inactive-message{
+  text-align: center;
+}

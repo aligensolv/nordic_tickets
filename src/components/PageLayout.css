@@ -1,0 +1,50 @@
+/* src/components/PageLayout.css (Create this file) */
+
+/* Custom Navbar Styles */
+.custom-navbar {
+    background-color: #007bff !important; /* Change to your preferred background color */
+    box-shadow: 0px 2px 4px rgba(0, 0, 0, 0.1); /* Add a subtle shadow */
+    color: white;
+    padding: 20px;
+    position: sticky;
+    top: 0;
+  }
+
+  .main-layout-content{
+    flex-grow: 1;
+  }
+  
+  .custom-navbar .custom-brand {
+    font-size: 1rem; /* Increase font size for the brand */
+    font-weight: bold;
+  }
+  
+  /* Custom Footer Styles */
+  .custom-footer {
+    background-color: #333; /* Change to your preferred background color */
+    width: 100%;
+    padding: 12px;
+    color: white
+  }
+  
+  .custom-footer a {
+    color: #fff; /* Change link color to white */
+  }
+  
+  /* Center footer text vertically */
+  .custom-footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  /* Make the footer text larger */
+  .custom-footer p {
+    font-size: 1.2rem;
+  }
+  
+  .page-layout{
+    display: flex;
+    flex-direction: column;
+    height: 100vh;
+  }
